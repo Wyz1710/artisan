@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Minimalist E-commerce Website Design
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# artisan
+>>>>>>> 5151859db20b20bad51a1299c99a8e5e6fb6a552
