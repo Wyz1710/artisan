@@ -1,0 +1,12 @@
+{
+  "importMap": "./import_map.json",
+  "tasks": {
+    "start": "deno run --allow-all --watch https://deno.land/std@0.168.0/http/file_server.ts"
+  },
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": false,
+    "strict": true,
+    "lib": ["deno.window", "dom", "dom.iterable"]
+  }
+}
